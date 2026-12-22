@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<title>Mensageiro — um planetinha e três cartas</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<canvas id="scene"></canvas>
+
+<div id="hud" class="hidden">
+  <div class="hud-top">
+    <span class="brand">MENSAGEIRO</span>
+    <span id="timer">00:00</span>
+  </div>
+  <ul id="tasks"></ul>
+  <p class="hint">WASD anda · Espaço pula · E fala</p>
+</div>
+
+<div id="prompt" class="hidden"><span class="key">E</span><span id="prompt-text"></span></div>
+
+<div id="dialog" class="hidden">
+  <div id="dialog-who"></div>
+  <div id="dialog-text"></div>
+  <div class="dialog-hint">E ou clique para continuar</div>
+</div>
+
+<div id="emoji-bar" class="hidden">
+  <button type="button" data-emoji="👋">👋</button>
+  <button type="button" data-emoji="📦">📦</button>
+  <button type="button" data-emoji="❤️">❤️</button>
+  <button type="button" data-emoji="😴">😴</button>
+</div>
+
+<div id="touch-controls">
+  <div id="joystick"><div id="knob"></div></div>
+  <div class="touch-right">
+    <button type="button" id="btn-jump">Pular</button>
+    <button type="button" id="btn-action">E</button>
+  </div>
+</div>
+
+<div id="start" class="screen">
+  <div class="panel">
+    <h1>MENSAGEIRO</h1>
+    <p class="sub">Um planetinha. Três cartas. Nenhuma pressa.</p>
+    <ul class="how">
+      <li>Ande com <b>W A S D</b> e pule com <b>Espaço</b>.</li>
+      <li>Chegue perto das pessoas e aperte <b>E</b>.</li>
+      <li>Entregue as cartas de Yuki, Haru e Sora.</li>
+    </ul>
+    <button type="button" id="btn-start">Começar a ronda</button>
+    <p class="foot">Feito com HTML5 e WebGL. Inspirado no jogo Messenger, do estúdio Abeto.</p>
+  </div>
+</div>
+
+<div id="win" class="screen hidden">
+  <div class="panel">
+    <h1>Ronda completa</h1>
+    <p class="sub" id="win-sub">Todas as cartas chegaram.</p>
+    <button type="button" id="btn-again">Jogar de novo</button>
+  </div>
+</div>
+
+<div id="toast" class="hidden"></div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+  }
+}
+</script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
