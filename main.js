@@ -263,7 +263,7 @@ function makePerson(jacket, cap) {
 /* ---------------- locais ---------------- */
 
 const postDir = dirFrom(0.3, 0.3);
-const spawnDir = dirFrom(0.14, 0.72);
+const spawnDir = dirFrom(0.0, 1.05);
 
 const deliveries = [
   {
